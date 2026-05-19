@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Counter</title>
+    <style>
+        .operation{
+            background-color: rgb(233, 47, 47);
+            border-radius: 10px;
+            border: none;
+            padding: 5px 13px;
+            font-weight: 800;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 17px;
+    
+        }
+
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+        .operation:hover{
+            cursor: pointer;
+                      background-color: rgb(238, 154, 154);
+        }
+        .reset:hover{
+            cursor: pointer;
+                      background-color: rgb(228, 226, 226);
+        }
+        
+        .reset{
+            background-color: rgb(192, 189, 189);
+            border-radius: 10px;
+            border: none;
+            padding: 5px 25px;
+            font-weight: 800;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 17px;
+        }
+       
+        .box{
+            background-color: whitesmoke;
+            border-radius: 10px;
+            border: none;
+            width: 200px;
+            padding: 20px;
+            margin: auto;
+            margin-top: 20px;
+        }
+        body{
+            text-align: center;
+            align-items: center;
+            background-color: rgb(15, 15, 67);
+            
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="box">
+        <p id="count">0</p>
+
+        <button  onclick="minus()" class="operation">-</button>
+        <button  onclick="zero()" class="reset">Reset</button>
+        <button onclick="plus()" class="operation">+</button>
+    </div>
+
+
+    <script>
+        let output = document.getElementById("count")
+        let count = 0
+
+        function plus(){
+            count = count + 1
+            output.textContent=count
+        }
+
+        function minus(){
+            count = count - 1
+            output.textContent=count
+        }
+        // function minus(){
+
+        //     if (count <= -10) {l
+        //         alert("You cannot count any further")
+        //     } else {
+        //          count = count - 1
+        //     }
+        //     output.textContent=count
+        // }
+        function zero(){
+            count = 0
+            output.textContent=count
+        }
+
+
+
+    </script>
+
+</body>
+</html>
